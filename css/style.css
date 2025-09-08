@@ -23,7 +23,7 @@ h1{
 }
 
 section{
-    margin: 0 100px 0 100px;
+    margin: 0 100px;
 }
 
 .subtitle{
@@ -38,4 +38,17 @@ a{
 
 .data{
     font-size: small;
+}
+/*header secondario*/
+
+figure{
+    margin-left: 0;
+}
+
+main{
+    margin-left: 100px;
+}
+
+ul{
+    padding-left: 13px;
 }
