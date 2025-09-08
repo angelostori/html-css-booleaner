@@ -1,0 +1,20 @@
+body{
+    margin: 0;
+}
+
+#main_header{
+    height: 100px;
+    background-color: #4ea0ff;
+    background-image: url(../img/pattern.png);
+    background-size: 33%;
+}
+
+#logo{
+    height: 50px;
+    width: auto;
+    margin-top: 40px;
+}
+
+.ml{
+    margin-left: 115px;
+}
