@@ -1,20 +1,41 @@
 body{
     margin: 0;
 }
+/*general*/
 
 #main_header{
     height: 100px;
     background-color: #4ea0ff;
     background-image: url(../img/pattern.png);
-    background-size: 33%;
+    background-size: 20%;
 }
 
 #logo{
     height: 50px;
     width: auto;
-    margin-top: 40px;
+    margin: 30px 0 20px 100px;
+}
+/*header principale*/
+
+h1{
+    font-size: 35px;
+    margin-bottom: 0;
 }
 
-.ml{
-    margin-left: 115px;
+section{
+    margin: 0 100px 0 100px;
+}
+
+.subtitle{
+    color: lightgrey;
+    margin-top: 0;
+}
+
+a{
+    color: #b1e4f2;
+    text-decoration: none;
+}
+
+.data{
+    font-size: small;
 }
