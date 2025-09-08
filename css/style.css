@@ -29,15 +29,17 @@ section{
 .subtitle{
     color: lightgrey;
     margin-top: 0;
+    font-size: small;
 }
 
 a{
     color: #b1e4f2;
     text-decoration: none;
+    font-size: small;
 }
 
 .data{
-    font-size: small;
+    font-size: smaller;
 }
 /*header secondario*/
 
@@ -46,9 +48,25 @@ figure{
 }
 
 main{
-    margin-left: 100px;
+    margin: 0 100px 50px 100px;
 }
 
 ul{
     padding-left: 13px;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+th{
+    text-align: left;
+    white-space: nowrap;
+    background-color: #1fa9e5;
+    color: white;
+    padding-right: 60px;
+}
+
+.even_row{
+    background-color: #b1e4f2;
 }
