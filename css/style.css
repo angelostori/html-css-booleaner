@@ -70,3 +70,23 @@ th{
 .even_row{
     background-color: #b1e4f2;
 }
+
+footer {
+    margin: 0 100px;
+}
+
+.footer_pic1{
+    background-image: url(/img/monitor.jpg);
+    height: 250px;
+    width: 300px;
+    margin: 10px 0 0 0;
+    color: white;
+}
+
+.footer_pic2{
+    background-image: url(/img/graph.jpg);
+    height: 250px;
+    width: 300px;
+    margin: 10px 0 0 0;
+    color: white;
+}
